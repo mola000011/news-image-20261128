@@ -1,5 +1,9 @@
 # The World in One Day — Saturday, November 28, 2026
 
+[![make.fun · news-image-20261128](https://make.fun/badge/news-image-20261128.svg)](https://make.fun/bounty/news-image-20261128?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261128)
+[![rank](https://make.fun/badge/news-image-20261128/mola000011/news-image-20261128/rank.svg)](https://make.fun/bounty/news-image-20261128/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261128)
+[![reward](https://make.fun/badge/news-image-20261128/mola000011/news-image-20261128/reward.svg)](https://make.fun/bounty/news-image-20261128?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261128)
+
 A one-image summary of the world's news of **Saturday, November 28, 2026**,
 drawn as a newspaper front page. Built for the make.fun competition
 `news-image-20261128` ("Sum up 28 November's world news in one image").
